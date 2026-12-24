@@ -28,4 +28,8 @@ defmodule ExMon.Game.Status do
   def print_move_message(:player, :attack, damage) do
     IO.puts("The Computer attacked the Player dealing #{damage} of damage")
   end
+
+  def print_move_message(player, :heal, life) do
+    IO.puts("The #{player} healed itself to #{life} life points")
+  end
 end
